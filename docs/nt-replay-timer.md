@@ -1,5 +1,7 @@
 # Apple TV 1 Windows 2000 replay — ACPI timer isolation
 
+> Historical laboratory record. Earlier pending or failed results refer to their recorded test dates, not the current release. See [current validation and physical status](validation.md) and the [public source preview](../README.md). Original hardware and private engineering material remain protected.
+
 > Historical research record. The current project is Honey Badger Computer, a two-OS system. See [current status](validation.md) and [installation policy](installer.md); this record is not deployment guidance.
 
 2026-12-27. Private owner-local QEMU diagnostic only; not a physical boot or installer qualification.

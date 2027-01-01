@@ -27,4 +27,4 @@ make internal-menu-emulator-test
 - `test/qemu_handoff.py`, `test/qemu_internal_menu.py`: guarded synthetic handoff, malformed payload rejection and read-only image preservation.
 - `test/ntatv_private_probe.py`: opt-in private Windows replay using owner-supplied compatible loader and a disposable disk image. Run `python3 test/ntatv_private_probe.py --help` for its options. The private Windows image, firmware captures and test outputs must never be committed.
 
-The launcher and three Make targets were exercised on Acer on December 28, 2026. The emulator does not duplicate the exact physical USB timing or Apple firmware. See [validation](../docs/validation.md).
+The launcher and three Make targets were exercised on Acer on December 28, 2026. On January 1, 2027 the public source export passed all three Make targets again on x86-64 Linux. The emulator does not duplicate the exact physical USB timing or Apple firmware. See [validation](../docs/validation.md).

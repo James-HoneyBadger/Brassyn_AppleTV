@@ -1,6 +1,6 @@
 # Brassyn Sr — Honey Badger Computer (Apple TV 1)
 
-**One Apple TV. Two operating systems.**
+**Native Windows 2000 on a first-generation Apple TV, with experimental two-OS boot research.**
 
 A first-generation Apple TV (A1218) repurposed as a compact, experimental dual-boot computer. Developed by James Temple.
 
@@ -22,8 +22,6 @@ python3 emulator/launch.py
 
 Start with the diskless emulator. Do not write a physical disk with this package. Supply your own licensed Windows and compatible loader inputs for optional advanced research. The ZIP is source-only; there is no Windows guest, ready-to-flash disk or full installer.
 
-Other family projects: [Brassyn I (SP7)](https://github.com/James-HoneyBadger/Project_Brassyn) · [Brassyn Jr (ESP32)](https://github.com/James-HoneyBadger/Brassyn-Jr) · [Brassyn III (Pi Zero 2 W)](https://github.com/James-HoneyBadger/Brassyn-III).
-
 ## The two operating systems
 
 | Operating system | Purpose | Current status |
@@ -33,11 +31,11 @@ Other family projects: [Brassyn I (SP7)](https://github.com/James-HoneyBadger/Pr
 
 HB_Boot provides the two-choice boot menu. Vega/OS, HB BASIC and the original Apple TV OS are no longer product boot options. Diagnostics and recovery remain separate from the operating-system choices.
 
-## Where we are — December 28, 2026
+## Current status — January 1, 2027
 
-The original 160 GB Apple TV now runs Windows 2000 Professional SP4 natively at 1280×720. The owner has used both keyboard and mouse through one USB hub and loaded an HTTP page in Internet Explorer. The mouse is still slightly rough; the emulator-qualified acceleration-off setting is an optional reversible Windows preference, not a new driver or a proven physical latency fix.
+The December 28 physical evidence confirms that the original 160 GB Apple TV runs Windows 2000 Professional SP4 natively at 1280×720. The owner has used both keyboard and mouse through one USB hub and loaded an HTTP page in Internet Explorer. The mouse is still slightly rough; the emulator-qualified acceleration-off setting is an optional reversible Windows preference, not a new driver or a proven physical latency fix.
 
-The two-choice menu, USB input regression and guarded handoff fixtures passed the Acer QEMU emulator suite. The completed physical two-OS boot configuration has **not** yet been qualified.
+The two-choice menu, USB input regression and guarded handoff fixtures passed the Acer QEMU emulator suite. The January 1 public source export also passed a fresh x86 Linux `make check` (31 Python tests plus native checks), `make emulator-test`, and `make internal-menu-emulator-test`. The downloadable source ZIP was downloaded back and checksum-verified. The completed physical two-OS boot configuration has **not** yet been qualified.
 
 The working Windows installation and bootloader are frozen as the recovery baseline. No reinstall, repartitioning or bootloader replacement is authorized. This independent public source preview is exported from the private research branch; the original development repository and physical baseline remain private and untouched. It is not a turnkey installer.
 
@@ -70,7 +68,7 @@ These commands build and test source and synthetic fixtures. They do not install
 
 ## Installation and recovery kit
 
-[Start here: installation, backup and rescue guide](install/README.md). The kit covers keeping the original internal drive, selecting a compatible replacement drive, removable USB boot, extracting and restoring the original image, and emulator testing. It includes source and image creation/verification tools, not Apple or Microsoft intellectual property. Final physical dual-boot deployment and Windows USB boot remain unqualified.
+[Start here: installation, backup and rescue guide](install/README.md). The kit covers keeping the original internal drive, selecting a compatible replacement drive, removable USB boot, extracting and restoring the original image, and emulator testing. It includes source and image creation/verification tools, not Apple or Microsoft intellectual property. Physical dual-boot deployment and Windows USB boot remain unqualified.
 
 ## Documentation
 

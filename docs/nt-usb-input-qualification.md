@@ -1,5 +1,7 @@
 # Windows 2000 USB input qualification — Apple TV 1
 
+> Historical laboratory record. Earlier pending or failed results refer to their recorded test dates, not the current release. See [current validation and physical status](validation.md) and the [public source preview](../README.md). Original hardware and private engineering material remain protected.
+
 2026-12-28. Research branch only; the working internal loader is frozen.
 
 **Latest status:** the actual Apple TV is now usable with keyboard and mouse together through the same USB hub after the guarded Windows-only companion-routing trial. The owner reports minor mouse roughness. The sections below preserve the chronological investigation, including rejected results. See [the companion-routing record](apple-tv-1-usb-companion-investigation.md) for current evidence and emulator limits. FreeLoader navigation on the physical unit is still a separate outstanding gate. No reinstall or bootloader replacement.

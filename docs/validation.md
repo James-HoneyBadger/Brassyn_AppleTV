@@ -1,10 +1,13 @@
 # Validation
 
-Last updated: December 28, 2026.
+Last updated: January 1, 2027. The December 28 hardware and private VM records are retained below.
 
 | Check | Status |
 | --- | --- |
-| Acer `make check` | Passed on the two-choice candidate and new installation-kit tools (19 Python tests) |
+| December 28 Acer `make check` | Passed on the two-choice candidate and new installation-kit tools (19 Python tests at that checkpoint) |
+| January 1 public preview `make check` | Passed on x86-64 Linux (31 Python tests plus native checks) |
+| January 1 public preview emulator tests | Both `make emulator-test` and `make internal-menu-emulator-test` passed, including valid/corrupt payload cases and unchanged read-only fixtures |
+| Downloadable source preview | Published, downloaded back and SHA-256 verified; see [export notes](../EXPORT-NOTES.md) |
 | Acer `make emulator-test` | Passed: framebuffer, USB/keyboard/mouse menu, EHCI and guarded handoff fixtures; read-only media unchanged |
 | Acer `make internal-menu-emulator-test` | Passed: both internal-disk handoff fixtures and corrupt-digest rejection; read-only fixture unchanged |
 | Windows desktop on actual Apple TV | Owner-confirmed native 1280×720 desktop and practical keyboard and mouse operation |

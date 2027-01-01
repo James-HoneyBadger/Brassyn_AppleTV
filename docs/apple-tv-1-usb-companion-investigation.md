@@ -1,5 +1,7 @@
 # Apple TV 1 USB input: companion-controller investigation
 
+> Historical laboratory record. Earlier pending or failed results refer to their recorded test dates, not the current release. See [current validation and physical status](validation.md) and the [public source preview](../README.md). Original hardware and private engineering material remain protected.
+
 Status (2026-12-28): **usable on the actual Apple TV with both devices through the hub; residual mouse roughness remains. Not fully hardware-qualified.** Keep the repository private pending physical keyboard and mouse operation together through the hub. No reinstall, no opened case, and no replacement of the working bootloader.
 
 ## Physical evidence (2026-12-27)
