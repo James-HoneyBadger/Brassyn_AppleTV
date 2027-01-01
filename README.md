@@ -1,4 +1,7 @@
-# Brassyn Sr — Honey Badger Computer (Apple TV 1)
+# Brassyn_AppleTV — Honey Badger Computer (Apple TV 1)
+
+> **Now part of the unified [Project:Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn) repository.** See [current Brassyn_AppleTV source and documentation](https://github.com/James-HoneyBadger/Project_Brassyn/tree/main/implementations/Brassyn_AppleTV). This repository preserves the original release downloads, source history and checksums.
+> Follow the [shared SP7 parity and qualification gates](https://github.com/James-HoneyBadger/Project_Brassyn/blob/main/implementations/Brassyn_AppleTV/docs/sp7-parity.md); actual Apple TV SP7 qualification is pending.
 
 **Native Windows 2000 on a first-generation Apple TV, with experimental two-OS boot research.**
 
@@ -8,7 +11,7 @@ A first-generation Apple TV (A1218) repurposed as a compact, experimental dual-b
 
 ## Quick start
 
-Download `Brassyn-Sr-0.1.0-preview-source.zip` and `SHA256SUMS` from [Releases](https://github.com/James-HoneyBadger/Brassyn-Sr/releases/tag/v0.1.0-preview). On an x86 Linux host:
+Download `Brassyn-Sr-0.1.0-preview-source.zip` and `SHA256SUMS` from [Releases](https://github.com/James-HoneyBadger/Brassyn_AppleTV/releases/tag/v0.1.0-preview). The historical archive retains its original Brassyn Sr filename. On an x86 Linux host:
 
 ```sh
 sha256sum -c SHA256SUMS
@@ -84,14 +87,3 @@ These commands build and test source and synthetic fixtures. They do not install
 ## Licensing
 
 Project source: GPL-3.0-only ([LICENSE](LICENSE), [source provenance](docs/provenance.md), [third-party notices](THIRD_PARTY_NOTICES.md)). Windows 2000, Microsoft binaries and product keys, NTATV binaries, proprietary Apple recovery files, and owner-local disk images are not distributed. Supply your own lawfully licensed Windows media and compatible loader files.
-
-## The Brassyn family
-
-| Project | Hardware / environment | Download |
-| --- | --- | --- |
-| [Brassyn I / SP7](https://github.com/James-HoneyBadger/Project_Brassyn) | Windows 2000 x86 compatibility and offline programming toolkit, qualified in QEMU/KVM | [SP7 source recipe](https://github.com/James-HoneyBadger/Project_Brassyn/releases/tag/sp7-20261224-licensing-correction) |
-| [Brassyn Sr](https://github.com/James-HoneyBadger/Brassyn-Sr) | Native Windows 2000 on the first-generation Apple TV; two-OS integration remains experimental | [Apple TV source preview](https://github.com/James-HoneyBadger/Brassyn-Sr/releases/tag/v0.1.0-preview) |
-| [Brassyn Jr](https://github.com/James-HoneyBadger/Brassyn-Jr) | Windows 3.1 on the ESP32 TTGO VGA32 v1.4 | [Firmware and source preview](https://github.com/James-HoneyBadger/Brassyn-Jr/releases/tag/v0.1.0-preview) |
-| [Brassyn III](https://github.com/James-HoneyBadger/Brassyn-III) | Windows 2000 x86 guest on Pi Zero 2 W bare-metal ARM64 firmware | [Firmware and source preview](https://github.com/James-HoneyBadger/Brassyn-III/releases/tag/v0.1.0-preview) |
-
-All projects are independent historical computing research. Bring your own licensed guest operating system and read the platform-specific setup and qualification notes before use.
